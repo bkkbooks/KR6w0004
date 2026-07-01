@@ -1,0 +1,12 @@
+canonical_identifier: bkk:krp/KR6w0004/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6w0004_D_000-0001a, ed: D, 'n': 0001a, source_xml_id: D04.8724.0001a}
+  - {type: line-break, offset: 0, content: '', id: KR6w0004_D_000-0001a01, ed: D, 'n': 0001a01}
+  - {type: xml-element, offset: 0, content: '', id: KR6w0004_D_000-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
+  - {type: xml-element, offset: 8, content: '', id: KR6w0004_D_000-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
+  - {type: line-break, offset: 8, content: '', id: KR6w0004_D_000-0001a02, ed: D, 'n': 0001a02}
+  body: []
+  back: []
+hash: sha256:32e2f90ad84568a4f6c460c90f1026a2cf81a170a816600615cef2585d99878b

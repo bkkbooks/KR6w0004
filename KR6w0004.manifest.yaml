@@ -1,0 +1,179 @@
+canonical_identifier: bkk:krp/KR6w0004/v1
+canonical_location: https://kanripo.org/bkk/KR6w0004/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 報恩金剛經文十二段
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D04/D04n8724.xml
+    old_id: D04n8724
+  edition:
+    short: bkk
+editions:
+- short: 國圖
+  label: 國圖
+  source_xml_id: wit.orig
+- short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0004_000.yaml, hash: 'sha256:4ac811f11f00d9617a6aaaa18a14e7cf1f69b37705652312bdb11fd1cacf93ac'}
+  - {seq: 1, filename: KR6w0004_001.yaml, hash: 'sha256:efd1e5631afd76cbcb5038ac1a0fdd7dd3b373328bf383eb5892bb81d2fcf2a6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6w0004_001.markers.yaml, hash: 'sha256:a997b9b852a37f8c764bbac9760a247d75184b0fb2dbf85296b129424e19ed48'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6w0004_D_000-mulu-1
+    span:
+    - front
+    - 8
+    - 8
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 2799
+  label: 報恩金󳉷經文十二段
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-1
+    span:
+    - body
+    - 228
+    - 228
+  label: 第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-2
+    span:
+    - body
+    - 358
+    - 358
+  label: 第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-3
+    span:
+    - body
+    - 517
+    - 517
+  label: 第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-4
+    span:
+    - body
+    - 735
+    - 735
+  label: 第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-5
+    span:
+    - body
+    - 843
+    - 843
+  label: 第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-6
+    span:
+    - body
+    - 1176
+    - 1176
+  label: 第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-7
+    span:
+    - body
+    - 1481
+    - 1481
+  label: 第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-8
+    span:
+    - body
+    - 1673
+    - 1673
+  label: 第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-9
+    span:
+    - body
+    - 1912
+    - 1912
+  label: 第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-10
+    span:
+    - body
+    - 2185
+    - 2185
+  label: 第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-11
+    span:
+    - body
+    - 2318
+    - 2318
+  label: 第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-12
+    span:
+    - body
+    - 2479
+    - 2479
+  label: 第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0004_D_001-mulu-13
+    span:
+    - body
+    - 2712
+    - 2712
+  label: 無明詩一首
+  type: mulu
+  level: 1
+hash: sha256:0de6eb36eacf3b36b466e1762d84c721f4613f62743d66a16a405e2123ee8ae9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
