@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6w0004_000.yaml, hash: 'sha256:4ac811f11f00d9617a6aaaa18a14e7cf1f69b37705652312bdb11fd1cacf93ac'}
-  - {seq: 1, filename: KR6w0004_001.yaml, hash: 'sha256:efd1e5631afd76cbcb5038ac1a0fdd7dd3b373328bf383eb5892bb81d2fcf2a6'}
+  - {seq: 1, filename: KR6w0004_001.yaml, hash: 'sha256:1515b03cbd8081455dd704e1eac90716837993092cf9dc7d6959a091351ad475'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0004_001.markers.yaml, hash: 'sha256:a997b9b852a37f8c764bbac9760a247d75184b0fb2dbf85296b129424e19ed48'}
+  - {seq: 0, role: markers, filename: assets/KR6w0004_000.markers.yaml, hash: 'sha256:32e2f90ad84568a4f6c460c90f1026a2cf81a170a816600615cef2585d99878b'}
+  - {seq: 1, role: markers, filename: assets/KR6w0004_001.markers.yaml, hash: 'sha256:f074baea1f9a6dbcd11f07cdcf0358c19010a7efeb9a1416ce4f1d827f15f4ea'}
 table_of_contents:
 - ref:
     seq: 0
@@ -173,7 +174,4 @@ table_of_contents:
   label: 無明詩一首
   type: mulu
   level: 1
-hash: sha256:0de6eb36eacf3b36b466e1762d84c721f4613f62743d66a16a405e2123ee8ae9
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cf6a2cc68bbb91d257487d66ad8670c30a8f7929fbca3aafcea15be336a9e647
