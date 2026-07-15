@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6w0004/v1
 canonical_location: https://kanripo.org/bkk/KR6w0004/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 報恩金剛經文十二段
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6w0004_000.yaml, hash: 'sha256:4ac811f11f00d9617a6aaaa18a14e7cf1f69b37705652312bdb11fd1cacf93ac'}
-  - {seq: 1, filename: KR6w0004_001.yaml, hash: 'sha256:1515b03cbd8081455dd704e1eac90716837993092cf9dc7d6959a091351ad475'}
+  - {seq: 1, filename: KR6w0004_001.yaml, hash: 'sha256:838d73c60c40c24fc2e5ce5c1a3aaa717f4c14786d4de0f6ba7526b7c9908b3c'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6w0004_000.markers.yaml, hash: 'sha256:32e2f90ad84568a4f6c460c90f1026a2cf81a170a816600615cef2585d99878b'}
-  - {seq: 1, role: markers, filename: assets/KR6w0004_001.markers.yaml, hash: 'sha256:f074baea1f9a6dbcd11f07cdcf0358c19010a7efeb9a1416ce4f1d827f15f4ea'}
+  - {seq: 1, role: markers, filename: assets/KR6w0004_001.markers.yaml, hash: 'sha256:415c28b8a88d653717a30669f913af4d3b983429d64336bcec22cba5722443dd'}
 table_of_contents:
 - ref:
     seq: 0
@@ -174,4 +174,7 @@ table_of_contents:
   label: 無明詩一首
   type: mulu
   level: 1
-hash: sha256:cf6a2cc68bbb91d257487d66ad8670c30a8f7929fbca3aafcea15be336a9e647
+hash: sha256:3219719d39e7dc45231678b9acea2e68c588d1c04abcda5d866c61b63b37b27b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
