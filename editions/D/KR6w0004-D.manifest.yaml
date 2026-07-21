@@ -19,17 +19,17 @@ metadata:
     short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0004_000-D.yaml, hash: 'sha256:4ac811f11f00d9617a6aaaa18a14e7cf1f69b37705652312bdb11fd1cacf93ac'}
+  - {seq: 0, filename: KR6w0004_000-D.yaml, hash: 'sha256:7f19df510db0046f1e839fada41961db0ff30900935fae7710718bff7d464718'}
   - {seq: 1, filename: KR6w0004_001-D.yaml, hash: 'sha256:1515b03cbd8081455dd704e1eac90716837993092cf9dc7d6959a091351ad475'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0004_000-D.markers.yaml, hash: 'sha256:e12b66e94bcc2d4e09e20444294dd567908bd9f294e779f91c711ce44c928341'}
+  - {seq: 0, role: markers, filename: assets/KR6w0004_000-D.markers.yaml, hash: 'sha256:fb2c107f58096c137b31ab14f445efb28d4cbe98baab3378c90678b63cbaae93'}
   - {seq: 1, role: markers, filename: assets/KR6w0004_001-D.markers.yaml, hash: 'sha256:02d16ea2c124912755143396e9ddc547e2565f94ec646996ac8c966b9e149d61'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6w0004_D_000-mulu-1
     span:
-    - front
+    - body
     - 8
     - 8
   label: 前文
@@ -175,4 +175,4 @@ table_of_contents:
   label: 無明詩一首
   type: mulu
   level: 1
-hash: sha256:246950adb968ab535fd776af9637a853827804dc242c1a5ae3f83c097ff55660
+hash: sha256:2aea294b3e3bd89d5f86af20e1cfe16c507df4d71937500b23dea1d3ced26ce9

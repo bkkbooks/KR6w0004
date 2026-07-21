@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6w0004/d/v1/juan/0
 seq: 0
-front:
+body:
   text: 愚癡人弟子楊仙鸖
   hash: sha256:6b0b48ce840721b727447c6b268763db32b70c63c1b1930c48ad6da38e55d734
   markers:
   - {type: 其他, offset: 8, content: 前文, id: KR6w0004_D_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 報恩金剛經文十二段
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D04/D04n8724.xml
     old_id: D04n8724
-hash: sha256:4ac811f11f00d9617a6aaaa18a14e7cf1f69b37705652312bdb11fd1cacf93ac
+hash: sha256:7f19df510db0046f1e839fada41961db0ff30900935fae7710718bff7d464718
